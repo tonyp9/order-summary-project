@@ -98,3 +98,9 @@ footer {
 h1, h2 {
   margin: 0;
 }
+@media(max-width: 380px) {
+  body {
+    background-image: url("./images/pattern-background-mobile.svg");
+    background-size: cover;
+  }
+}
